@@ -3,7 +3,7 @@
 All notable changes to this package are documented here.
 Format loosely follows [Keep a Changelog](https://keepachangelog.com/), versioning is semver.
 
-## [1.0.0] - Unreleased
+## [1.0.0] - 2026-12-21
 
 ### Added
 - `Badges::put()` (facade) creates or updates a badge with a single call and never throws on network or API errors.
