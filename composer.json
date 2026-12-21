@@ -1,0 +1,64 @@
+{
+    "name": "zhylon/badges-laravel",
+    "description": "Push live values from your Laravel app to Zhylon Badges for your GitHub READMEs.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["zhylon", "badges", "laravel", "shields", "readme", "eu-hosted"],
+    "homepage": "https://github.com/Zhylon/zhylon-badges-laravel",
+    "support": {
+        "issues": "https://github.com/Zhylon/zhylon-badges-laravel/issues",
+        "source": "https://github.com/Zhylon/zhylon-badges-laravel"
+    },
+    "authors": [
+        {
+            "name": "Toby Maxham",
+            "homepage": "https://zhylon.net",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "illuminate/console": "^12.0 || ^13.0",
+        "illuminate/contracts": "^12.0 || ^13.0",
+        "illuminate/http": "^12.0 || ^13.0",
+        "illuminate/support": "^12.0 || ^13.0"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.30",
+        "orchestra/testbench": "^10.0 || ^11.0",
+        "pestphp/pest": "^3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Zhylon\\BadgesLaravel\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Zhylon\\BadgesLaravel\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": [
+            "./vendor/bin/pest tests/"
+        ]
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Zhylon\\BadgesLaravel\\BadgesServiceProvider"
+            ],
+            "aliases": {
+                "Badges": "Zhylon\\BadgesLaravel\\Facades\\Badges"
+            }
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    }
+}
